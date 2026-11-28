@@ -40,10 +40,10 @@ End-to-end data analytics project. I built an ETL pipeline that cleans a messy r
 - Country reflects where a product is sold, not customer location.
 
 ## Repository Structure
-data/ raw and cleaned datasets
-notebooks/ Python cleaning script
-sql/ schema (DDL) and load (DML) scripts
-dashboard/ Power BI file and screenshots
+- data/ raw and cleaned datasets
+- notebooks/ Python cleaning script
+- sql/ schema (DDL) and load (DML) scripts
+- dashboard/ Power BI file and screenshots
 
 ## Data Source
-[Kaggle: https://www.kaggle.com/datasets/nudratabbas/real-world-retail-data-for-data-cleaning-easy]
+- [Kaggle: https://www.kaggle.com/datasets/nudratabbas/real-world-retail-data-for-data-cleaning-easy]
