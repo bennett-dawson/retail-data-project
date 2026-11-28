@@ -47,3 +47,5 @@ End-to-end data analytics project. I built an ETL pipeline that cleans a messy r
 
 ## Data Source
 - [Kaggle: https://www.kaggle.com/datasets/nudratabbas/real-world-retail-data-for-data-cleaning-easy]
+
+*Claude (Anthropic) was used as a support tool for guidance, code review, and validation. All decisions, testing, and final work are my own.*
